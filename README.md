@@ -90,22 +90,6 @@ Driven by a pursuit of technical mastery, my long-term career milestone is to co
 
 ---
 
-## 🚀 Featured Infrastructure & Systems
-
-### 🛠️ 1. Intelligent Automation Knowledge & Productivity Platform
-> An enterprise-grade semantic data platform designed to process unorganized knowledge silos into actionable, contextual operational vectors.
-* **Tech Stack:** `Java`, `Spring Boot`, `PostgreSQL`, `OpenAI API`, `Vector DB`, `Docker`
-* **Key Features:** Implements high-throughput asynchronous document ingestion pipelines; relies on vector embeddings for granular semantic lookup; exposes robust rate-limited RESTful endpoints securing operational intelligence context.
-* [📁 Explore Live Repositories](https://github.com/Buddhbhushan-Gaikwad?tab=repositories)
-
-### ✈️ 2. Smart Travel Intelligent Multi-Stage Identity Workflow
-> A microservices-backed transactional routing and booking grid built with distributed processing constraints and automated identity checkpoints.
-* **Tech Stack:** `Spring Cloud`, `Spring Boot`, `Apache Kafka`, `Redis`, `MySQL`, `React`
-* **Key Features:** Event-driven multi-stage confirmation bus orchestrated over Kafka; low-latency caching structures for automated session lookups engineered via Redis clusters.
-* [📁 Explore Live Repositories](https://github.com/Buddhbhushan-Gaikwad?tab=repositories)
-
----
-
 ## 📈 Engineering Journey
 
 ## 🎓 Education & Background
